@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="kn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ಕಾವ್ಯ ಮತ್ತು ಆಕಾಶ್ (Kavya mattu Akash)</title>
+  
+  <!-- Google Fonts for clean Kannada rendering -->
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Noto Serif Kannada', serif;
+      background-color: #fdfbf7;
+      color: #2c2c2c;
+      line-height: 1.9;
+    }
+
+    /* Header Styling */
+    header {
+      text-align: center;
+      padding: 35px 20px 25px;
+      background: linear-gradient(135deg, #fff5f5 0%, #ffe8e8 100%);
+      border-bottom: 1px solid #f0d9d9;
+    }
+
+    header h1 {
+      font-family: 'Noto Sans Kannada', sans-serif;
+      color: #b91c1c;
+      font-size: 2.2rem;
+      margin-bottom: 6px;
+    }
+
+    header p {
+      color: #6b7280;
+      font-size: 1rem;
+      font-family: sans-serif;
+      letter-spacing: 0.5px;
+    }
+
+    /* 1. Outer marquee container */
+    .image-marquee {
+      display: flex;
+      overflow: hidden;
+      width: 100%;
+      background: #18181b;
+      padding: 18px 0;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    }
+
+    /* 2. Inner track holds both sets of images */
+    .marquee-track {
+      display: flex;
+      gap: 20px;
+      width: max-content;
+      animation: scrollLeft 25s linear infinite;
+    }
+
+    .image-marquee:hover .marquee-track {
+      animation-play-state: paused;
+    }
+
+    .marquee-track img {
+      height: 110px;
+      width: auto;
+      border-radius: 8px;
+      flex-shrink: 0;
+      object-fit: cover;
+      border: 2px solid #3f3f46;
+      transition: transform 0.3s ease;
+    }
+
+    .marquee-track img:hover {
+      transform: scale(1.06);
+      border-color: #f87171;
+    }
+
+    /* 3. Smooth infinite loop */
+    @keyframes scrollLeft {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    /* Story Container */
+    .story-container {
+      max-width: 780px;
+      margin: 40px auto;
+      padding: 40px 45px;
+      background: #ffffff;
+      border: 2px double #3b82f6;
+      border-radius: 12px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    }
+
+    .story-container p {
+      font-size: 1.15rem;
+      margin-bottom: 22px;
+      color: #1f2937;
+    }
+
+    /* Centered Featured Image inside the story */
+    .story-image-wrapper {
+      text-align: center;
+      margin: 30px 0;
+    }
+
+    .story-image-wrapper img {
+      max-width: 100%;
+      width: 450px;
+      height: auto;
+      border-radius: 10px;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #6b7280;
+      font-size: 0.9rem;
+    }
+
+    /* Mobile Responsiveness */
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.7rem;
+      }
+      .story-container {
+        margin: 20px 15px;
+        padding: 25px 20px;
+      }
+      .story-container p {
+        font-size: 1.05rem;
+      }
+      .marquee-track img {
+        height: 85px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>ಕಾವ್ಯ ಮತ್ತು ಆಕಾಶ್</h1>
+    <p>Kavya mattu Akash — ಒಂದು ಸುಂದರ ಪ್ರೇಮಕಥೆ</p>
+  </header>
+
+  <section class="image-marquee" aria-label="Story Image Gallery">
+    <div class="marquee-track">
+      <!-- Original Set of Images -->
+      <img src="im2/i1.png" alt="Scene 1">
+      <img src="im2/i2.png" alt="Scene 2">
+      <img src="im2/i3.png" alt="Scene 3">
+      <img src="im2/i4.png" alt="Scene 4">
+      <img src="im2/i5.png" alt="Scene 5">
+      <img src="im2/i6.png" alt="Scene 6">
+      <img src="im2/i7.png" alt="Scene 7">
+      <img src="im2/i8.png" alt="Scene 8">
+      <img src="im2/i9.png" alt="Scene 9">
+      <img src="im2/i10.png" alt="Scene 10">
+      <img src="im2/i11.png" alt="Scene 11">
+      <img src="im2/i12.png" alt="Scene 12">
+
+      <!-- Exact Duplicate Set (Required for seamless looping) -->
+      <img src="im2/i1.png" alt="Scene 1">
+      <img src="im2/i2.png" alt="Scene 2">
+      <img src="im2/i3.png" alt="Scene 3">
+      <img src="im2/i4.png" alt="Scene 4">
+      <img src="im2/i5.png" alt="Scene 5">
+      <img src="im2/i6.png" alt="Scene 6">
+      <img src="im2/i7.png" alt="Scene 7">
+      <img src="im2/i8.png" alt="Scene 8">
+      <img src="im2/i9.png" alt="Scene 9">
+      <img src="im2/i10.png" alt="Scene 10">
+      <img src="im2/i11.png" alt="Scene 11">
+      <img src="im2/i12.png" alt="Scene 12">
+    </div>
+  </section>
+
+  <main class="story-container">
+    <p>
+      ಮಲೆನಾಡಿನ ಒಂದು ಪುಟ್ಟ ಹಳ್ಳಿಯಲ್ಲಿ ಆಕಾಶ್ ಎಂಬ ಹುಡುಗ ಬೆಳೆಯುತ್ತಿದ್ದನು. ಆತನಿಗೆ ಪ್ರಪಂಚವೆಂದರೆ ತನ್ನ ಅಜ್ಜ ಮತ್ತು ಅವರು ಊರಿನಲ್ಲಿ ನಡೆಸುತ್ತಿದ್ದ ಒಂದು ಪುಟ್ಟ ಕಿರಾಣಿ ಅಂಗಡಿ. ಶಾಲೆ ಮುಗಿದ ತಕ್ಷಣ ಆಕಾಶ್ ಅಜ್ಜನ ಅಂಗಡಿಗೆ ಓಡಿ ಬರುತ್ತಿದ್ದನು. ಅಜ್ಜನ ಜೊತೆ ಹರಟೆ ಹೊಡೆಯುವುದು, ಅಂಗಡಿಗೆ ಬರುವವರಿಗೆ ಸಾಮಾನು ತೂಕ ಮಾಡಿ ಕೊಡುವುದು ಆತನಿಗೆ ಎಲ್ಲಿಲ್ಲದ ಖುಷಿ. ಆಕಾಶ್‌ಗೆ ಪ್ರಾಣಿ-ಪಕ್ಷಿಗಳೆಂದರೆ ಪಂಚಪ್ರಾಣ. ಅಂಗಡಿಯ ಮೇಲ್ಛಾವಣಿಯಲ್ಲಿ ಗೂಡು ಕಟ್ಟಿದ್ದ ಪಾರಿವಾಳಗಳು, ಅಂಗಡಿಯ ಮೂಲೆಯಲ್ಲಿ ಬೆಚ್ಚಗೆ ಮಲಗುತ್ತಿದ್ದ ಬೆಕ್ಕುಗಳು ಮತ್ತು ಹಿತ್ತಲಿನಲ್ಲಿದ್ದ ಹಸುಗಳ ಜೊತೆ ಆತ ಆಟವಾಡುತ್ತಾ ಬೆಳೆದನು. ಓದಿನಲ್ಲಿ ಚುರುಕಾಗಿದ್ದ ಆಕಾಶ್, ಕ್ರೀಡೆಯಲ್ಲೂ ಮುಂದಿದ್ದನು. ಆತನ ವಿನಯ ಮತ್ತು ಚುರುಕುತನದಿಂದಾಗಿ ಶಾಲೆಯ ಶಿಕ್ಷಕರಿಗೂ ಆತನೆಂದರೆ ಬಹಳ ಅಚ್ಚುಮೆಚ್ಚು.
+    </p>
+
+    <p>
+      ಆದರೆ ವಿಧಿಯ ಆಟ ಬೇರೆಯೇ ಇತ್ತು. ಆಕಾಶ್ ಇನ್ನೂ ಶಾಲೆಯಲ್ಲಿ ಓದುತ್ತಿರುವಾಗಲೇ, ಆತನ ಪ್ರೀತಿಯ ಅಜ್ಜ ತೀರಿಕೊಂಡರು. ತನ್ನ ನೆಚ್ಚಿನ ಅಜ್ಜನನ್ನು ಕಳೆದುಕೊಂಡ ಆಕಾಶ್‌ಗೆ ಆಕಾಶವೇ ಕಳಚಿ ಬಿದ್ದಂತಾಯಿತು. ತುಂಬಾ ದುಃಖವಾದರೂ, ಆತ ಇನ್ನೂ ಚಿಕ್ಕವನಾಗಿದ್ದರಿಂದ ಶಾಲೆ ಮತ್ತು ಗೆಳೆಯರ ಒಡನಾಟದಲ್ಲಿ ನಿಧಾನವಾಗಿ ಆ ನೋವಿನಿಂದ ಹೊರಬಂದನು.
+    </p>
+
+    <p>
+      ನೋಡನೋಡುತ್ತಿದ್ದಂತೆ ಶಾಲಾ ದಿನಗಳು ಮುಗಿದವು. ಕಾಲೇಜು ಸೇರುವ ಮುನ್ನ ಇದ್ದ ರಜಾದಿನಗಳಲ್ಲಿ, ಆಕಾಶ್ ತನ್ನ ಗೆಳೆಯನ ಕಿರಾಣಿ ಅಂಗಡಿಯಲ್ಲಿ ಸಮಯ ಕಳೆಯುತ್ತಿದ್ದನು. ಆ ಗೆಳೆಯನು ಶಾಲೆಯಲ್ಲಿದ್ದ ಕಾವ್ಯ ಎಂಬ ಹುಡುಗಿಯೊಂದಿಗೆ ಓದಿನ ವಿಚಾರವಾಗಿ ಫೋನ್‌ನಲ್ಲಿ ಮಾತನಾಡುತ್ತಿದ್ದನು. ಆಕೆಯ ಮಾತುಗಳನ್ನು ಕೇಳಿ ಕುತೂಹಲಗೊಂಡ ಆಕಾಶ್, ಗೆಳೆಯನಿಂದ ಕಾವ್ಯಳ ನಂಬರ್ ಪಡೆದುಕೊಂಡನು. ದಿನಗಳು ಕಳೆದಂತೆ ಆಕಾಶ್‌ಗೆ ಕಾವ್ಯಳ ಮೇಲೆ ಪ್ರೀತಿ ಚಿಗುರಿತು. ಒಂದು ದಿನ ಧೈರ್ಯ ಮಾಡಿ ತನ್ನ ಪ್ರೀತಿಯನ್ನು ಆಕೆಯ ಮುಂದೆ ಹೇಳಿಕೊಂಡನು.
+    </p>
+
+    <div class="story-image-wrapper">
+      <img src="im2/i1.png" alt="ಆಕಾಶ್ ಮತ್ತು ಕಾವ್ಯ">
+    </div>
+
+    <p>
+      ಆದರೆ, ಆಕಾಶ್ ಯಾರೆಂಬುದೇ ಸರಿಯಾಗಿ ತಿಳಿದಿರದ ಕಾವ್ಯ, ಆತನ ಪ್ರೀತಿಯನ್ನು ನಿರಾಕರಿಸಿದಳು. ಕಾಲೇಜು ದಿನಗಳು ಶುರುವಾದವು. ಕಾವ್ಯ ತನ್ನ ಸಂಪೂರ್ಣ ಗಮನವನ್ನು ಓದಿನ ಮೇಲೆ ಕೇಂದ್ರೀಕರಿಸಿ, ಮುಂದೆ ಇಂಜಿನಿಯರಿಂಗ್ ಕಾಲೇಜಿಗೆ ಸೇರಿದಳು. ಇತ್ತ ಆಕಾಶ್‌ಗೆ ಕಾಲೇಜು ಓದಿನಲ್ಲಿ ಅಷ್ಟಾಗಿ ಆಸಕ್ತಿ ಉಳಿಯಲಿಲ್ಲ. ತನ್ನ ಬದುಕನ್ನು ತಾನೇ ಕಟ್ಟಿಕೊಳ್ಳಬೇಕೆಂಬ ಛಲದಿಂದ ಆತ ಬೆಂಗಳೂರಿಗೆ ಬಂದನು. ಬೆಂಗಳೂರಿನ ವೇಗದ ಬದುಕಿಗೆ ಹೊಂದಿಕೊಂಡ ಆಕಾಶ್, ಹೊಸ ಕೌಶಲ್ಯಗಳನ್ನು ಕಲಿತು ಹಗಲಿರುಳು ಕಷ್ಟಪಟ್ಟು ಕೆಲಸ ಮಾಡತೊಡಗಿದನು. ಹಲವು ಕಷ್ಟಗಳನ್ನು ಎದುರಿಸಿ, ತನ್ನ ಪ್ರಾಮಾಣಿಕತೆ ಮತ್ತು ಪರಿಶ್ರಮದಿಂದ ಜೀವನದಲ್ಲಿ ಒಳ್ಳೆಯ ಮಟ್ಟಕ್ಕೆ ಬೆಳೆದು ನಿಂತನು.
+    </p>
+
+    <p>
+      ವರ್ಷಗಳು ಉರುಳಿದವು. ಕಾವ್ಯ ತನ್ನ ಇಂಜಿನಿಯರಿಂಗ್ ಮುಗಿಸಿದಳು. ಈ ನಡುವೆ ಆಕಾಶ್‌ನ ವ್ಯಕ್ತಿತ್ವ, ಆತನ ಪ್ರಾಮಾಣಿಕ ನಡವಳಿಕೆ, ಮಾತನಾಡುವ ಶೈಲಿ ಮತ್ತು ಎಂತಹ ಕಷ್ಟದ ಪರಿಸ್ಥಿತಿಯನ್ನೂ ನಿಭಾಯಿಸುವ ಆತನ ಧೈರ್ಯ ಕಾವ್ಯಳ ಗಮನ ಸೆಳೆಯಿತು. ಆತನ ಸರಳತೆ ಮತ್ತು ಒಳ್ಳೆಯ ಗುಣಗಳಿಗೆ ಆಕೆ ಮಾರುಹೋದಳು. ಒಂದು ದಿನ ಕಾವ್ಯಳೇ ಆಕಾಶ್‌ಗೆ ಮೆಸೇಜ್ ಮಾಡಿದಳು. ವರ್ಷಗಳೇ ಕಳೆದರೂ ಕಾವ್ಯಳ ಮೇಲಿನ ಪ್ರೀತಿಯನ್ನು ಮನಸ್ಸಿನಲ್ಲಿ ಹಾಗೇ ಉಳಿಸಿಕೊಂಡಿದ್ದ ಆಕಾಶ್, ಸಂತೋಷದಿಂದ ಆಕೆಯನ್ನು ಸ್ವೀಕರಿಸಿದನು.
+    </p>
+
+    <p>
+      ಇಬ್ಬರೂ ಮತ್ತೆ ಮಾತನಾಡಲು ಶುರುಮಾಡಿದರು. ಆಕಾಶ್ ಮೊದಲಿನಂತೆಯೇ ಕಾವ್ಯಳ ಬಗ್ಗೆ ಅಷ್ಟೇ ಕಾಳಜಿ ವಹಿಸುತ್ತಿದ್ದನು. ಆತನ ಈ ನಿಸ್ವಾರ್ಥ ಪ್ರೀತಿಯನ್ನು ಕಂಡು ಕಾವ್ಯಳಿಗೆ ಆತನ ಮೇಲೆ ಇನ್ನಷ್ಟು ಪ್ರೀತಿ ಹೆಚ್ಚಾಯಿತು. "ನಾನು ವರ್ಷಗಳ ಹಿಂದೆಯೇ ನಿನ್ನನ್ನು ಅರ್ಥಮಾಡಿಕೊಂಡು ನಿನ್ನ ಜೊತೆಗಿರಬೇಕಿತ್ತು. ನಿನ್ನಂತಹ ಒಳ್ಳೆಯ ವ್ಯಕ್ತಿಯನ್ನು ಅರಿಯದೆ ತಪ್ಪು ಮಾಡಿದೆ, ದಯವಿಟ್ಟು ನನ್ನನ್ನು ಕ್ಷಮಿಸು" ಎಂದು ಕಾವ್ಯ ಪಶ್ಚಾತ್ತಾಪದಿಂದ ಆಕಾಶ್ ಬಳಿ ಕ್ಷಮೆ ಕೇಳಿದಳು. ಕರುಣಾಮಯಿ ಮತ್ತು ವಿಶಾಲ ಹೃದಯದವನಾದ ಆಕಾಶ್, ನಗುತ್ತಲೇ ಆಕೆಯನ್ನು ಕ್ಷಮಿಸಿ ಅಪ್ಪಿಕೊಂಡನು. ಕೊನೆಗೆ, ಹಿರಿಯರ ಒಪ್ಪಿಗೆಯೊಂದಿಗೆ ಇಬ್ಬರೂ ಮದುವೆಯಾಗಿ, ಪ್ರೀತಿ ಮತ್ತು ನೆಮ್ಮದಿಯಿಂದ ಸುಂದರವಾದ ಜೀವನವನ್ನು ನಡೆಸಿದರು.
+    </p>
+  </main>
+
+  <footer>
+    <p>© 2026 ಕಾವ್ಯ ಮತ್ತು ಆಕಾಶ್</p>
+  </footer>
+
+</body>
+</html>
